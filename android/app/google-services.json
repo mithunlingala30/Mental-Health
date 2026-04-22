@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "68973135291",
+    "firebase_url": "https://health-f302a-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "health-f302a",
+    "storage_bucket": "health-f302a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:68973135291:android:9787dd21693d3fcb4c709e",
+        "android_client_info": {
+          "package_name": "com.example.voice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABVUQ5qFXBz9aKzzKtbLfCp-gLjKD-VrU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
